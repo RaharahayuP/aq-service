@@ -27,7 +27,7 @@ spec:
         - name: aq-service
           # Ganti OWNER (huruf kecil) dan tag dengan hasil CI terakhir, misalnya sha-1a2b3c4.
           # Mengubah baris ini lalu commit = merilis versi baru (GitOps).
-          image: ghcr.io/raharahayup/aq-service:sha-682eb6f
+          image: ghcr.io/raharahayup/aq-service:sha-92a492d
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
